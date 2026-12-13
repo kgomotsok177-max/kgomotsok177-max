@@ -22,7 +22,7 @@ Founder Kgomotso Lekola (BSc, Dip Data AI, MBA) is responsible for the mathemati
 
 The Institute's intellectual property includes trade marks, industrial designs and a utility patent filed with CIPC between 2020 and 2022.
 
-The companies are Elara-Cortex Mathematical Infrastructure for Complex Systems, Inc., a Delaware corporation, and Elara-Cortex Mathematical Infrastructure for Complex Systems (Pty) Ltd in Johannesburg; registration details are on the About page.
+The companies are Elara-Cortex Mathematical Infrastructure for Complex Systems, Inc., a Delaware corporation (Delaware file number 10676612), and Elara-Cortex Mathematical Infrastructure for Complex Systems (Pty) Ltd (CIPC Enterprise Number 2026/492586/07) in Johannesburg.
 
 Website: https://www.elara-cortex.com/ · Research: https://www.elara-cortex.com/research/ · Contact: hello@elara-cortex.com
 
