@@ -18,7 +18,7 @@ The evidence is public; source code and service implementations stay private.
 
 ElaraHive is the Institute's proprietary AI platform: https://ai.elara-cortex.com/
 
-Elara Shakespeare QA is a writing assistant for proposals, reports and important letters. Before you send a draft, it shows what changed: commitments, evidence and wording, in your own voice. It cannot verify truth or certify legal correctness: https://write.elara-cortex.com/
+Elara Shakespeare QA is a writing assistant for proposals, reports and important letters. Before you send a draft, it shows what changed: commitments, evidence and wording, in your own voice. It cannot verify truth or certify legal correctness: https://write.elara-cortex.com/ · Install it in Claude Code or Gemini CLI: https://github.com/kgomotsok177-max/elara-writer-qa
 
 ## People and company
 
