@@ -1,28 +1,29 @@
 # ELARA·CORTEX
 
-Mathematical Infrastructure for Complex Systems. The ELARA·CORTEX Institute for Decision Systems and Number Theory.
+ELARA·CORTEX builds mathematical infrastructure for complex systems: original mathematics applied to data compression, route optimisation, medical imaging and AI. It is the Institute for Decision Systems and Number Theory, operating from New Jersey and Johannesburg.
 
-ELARA·CORTEX is a research and product company registered in New Jersey (Elara-Cortex Mathematical Infrastructure for Complex Systems, Inc.) and in Johannesburg (Elara-Cortex Mathematical Infrastructure for Complex Systems (Pty) Ltd).
+## Evidence
 
-- Website: https://www.elara-cortex.com/
-- Contact: hello@elara-cortex.com
+On 40 published files, chosen by a published rule, its compression comes out smaller than Brotli, Zstandard, LZMA and ZIP at maximum settings; the limits of that test are in its evidence record.
+
+On a separate public mixed estate of 51 files, Elara Shrink saved 87.38% against 86.38% for the best of six standard tools per file, was smaller on 22 of those 51 files, and every restore passed the engine's own check.
+
+Each claim links to an evidence record that publishes the raw results, the limitations and the checksums. The Institute has 12 published papers, each stating its test conditions beside its results.
 
 ## Products
 
-- **NavIQ**
-- **ElaraShrink**
-- **ElaraHive**, chat and collaboration, at https://ai.elara-cortex.com/
-- **Elara Shakespeare QA**, an evidence-led writing assistant for ChatGPT, Claude, Cursor and Gemini, at https://write.elara-cortex.com/
+NavIQ brings road, maritime and aviation route planning together worldwide, and a saved route keeps guiding you through a loss of signal.
 
-## Research
+ElaraHive is the Institute's proprietary AI platform: https://ai.elara-cortex.com/
 
-Technical report TR-2026-01 and the GIMPS significance note are published at https://www.elara-cortex.com/research.
+## People and company
 
-## People
+Founder Kgomotso Lekola (BSc, Dip Data AI, MBA) is responsible for the mathematical research and product development; co-founder Dr Ali Monadjem (MBBCh) for the medical research and commercial work.
 
-- Kgomotso Lekola
-- Dr Ali Monadjem
+The Institute's intellectual property includes trade marks, industrial designs and a utility patent filed with CIPC between 2020 and 2022.
 
-## About this GitHub account
+The companies are Elara-Cortex Mathematical Infrastructure for Complex Systems, Inc., a Delaware corporation, and Elara-Cortex Mathematical Infrastructure for Complex Systems (Pty) Ltd in Johannesburg; registration details are on the About page.
 
-Public repositories on this account hold distributable packages only. Service implementations, scoring catalogues and source code stay private.
+Website: https://www.elara-cortex.com/ · Research: https://www.elara-cortex.com/research/ · Contact: hello@elara-cortex.com
+
+Source code and service implementations stay private.
